@@ -1,0 +1,26 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE files
+.vscode/
+.idea/
+
+# Saved models (keep .gitkeep or allow models folder)
+models/*.pkl
+!models/.gitkeep
+
+# Operating system files
+.DS_Store
+Thumbs.db

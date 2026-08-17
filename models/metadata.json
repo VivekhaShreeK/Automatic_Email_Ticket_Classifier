@@ -1,0 +1,38 @@
+{
+    "model_name": "Multinomial Naive Bayes",
+    "training_date": "2026-08-17 10:33:14",
+    "dataset_size": 140,
+    "train_samples": 112,
+    "test_samples": 28,
+    "categories": [
+        "Billing",
+        "General",
+        "HR",
+        "Technical"
+    ],
+    "metrics": {
+        "accuracy": 0.8571,
+        "macro_precision": 0.8601,
+        "macro_recall": 0.8571,
+        "macro_f1": 0.8566,
+        "weighted_f1": 0.8566
+    },
+    "all_model_performances": {
+        "Multinomial Naive Bayes": {
+            "accuracy": 0.8571,
+            "macro_f1": 0.8566
+        },
+        "Logistic Regression": {
+            "accuracy": 0.8571,
+            "macro_f1": 0.8566
+        }
+    },
+    "vectorizer_config": {
+        "ngram_range": [
+            1,
+            2
+        ],
+        "min_df": 2,
+        "sublinear_tf": true
+    }
+}
